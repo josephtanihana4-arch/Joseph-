@@ -1,0 +1,6 @@
+{
+  "name": "PaymeGate Onramp Connect",
+  "description": "Solana fiat-to-crypto onramp router with 20 active liquidity providers, live Solana Web3 verification, and built-in API key.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
